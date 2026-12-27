@@ -58,5 +58,20 @@
     "name": "Pet Houses",
     "image": "houses",
     "additions": 10
+  },
+  {
+    "name": "Pet Fashion",
+    "image": "fashion",
+    "additions": 10
+  },
+  {
+    "name": "Cat Trees & Scratchers",
+    "image": "climbing",
+    "additions": 10
+  },
+  {
+    "name": "Feeding & Dining",
+    "image": "dining",
+    "additions": 10
   }
 ]

@@ -67,3 +67,20 @@ button.carousel-arrow{border-color:#69443266;color:#694432!important}
 button.dot{background:#69443266!important}button.dot.is-active{background:#694432!important}
 
 .sheet-houses{background-image:url("/assets/sheet-houses.webp")}
+
+.sheet-fashion{background-image:url("/assets/sheet-fashion.webp")}
+.sheet-climbing{background-image:url("/assets/sheet-climbing.webp")}
+.sheet-dining{background-image:url("/assets/sheet-dining.webp")}
+/* Curated collection cards */
+.collections-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.collection-card{display:flex;min-height:210px;overflow:hidden;border:1px solid #e2ecef;border-radius:24px;background:#eef8fc;position:relative;transition:transform .2s,box-shadow .2s}
+.collection-card:nth-child(2){background:#f9f5f0;border-color:#eee5dc}.collection-card:nth-child(3){background:#f2f9fc}
+.collection-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px #523b2b18}
+.collection-copy{padding:25px 0 24px 24px;width:59%;position:relative;z-index:1}
+.collection-number{font-size:10px;letter-spacing:.14em;color:#916d59;font-weight:700}
+.collection-copy h3{font-size:clamp(17px,1.6vw,21px);margin:10px 0 8px;line-height:1.2}
+.collection-copy p{font-size:13px;color:#725f54;margin:0 0 18px;line-height:1.4}
+.collection-link{font-weight:700;font-size:12px;color:#386d88}
+.premium-photo{display:block;position:absolute;right:0;bottom:0;width:48%;height:100%;background-repeat:no-repeat;background-size:500% 200%;mix-blend-mode:multiply;mask-image:linear-gradient(90deg,transparent,#000 25%)}
+@media(max-width:1023px){.collections-grid{grid-template-columns:1fr}.collection-card{min-height:165px}.collection-copy{width:65%}.premium-photo{width:36%}}
+@media(max-width:480px){.collection-card{min-height:150px}.collection-copy{padding:20px}.collection-copy h3{font-size:18px}.collection-copy p{margin-bottom:12px}.premium-photo{width:42%}}
