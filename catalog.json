@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Dog Food",
+    "image": "dogfood",
+    "additions": 8
+  },
+  {
+    "name": "Cat Food",
+    "image": "catfood",
+    "additions": 9
+  },
+  {
+    "name": "Pet Toys",
+    "image": "toys",
+    "additions": 7
+  },
+  {
+    "name": "Pet Accessories",
+    "image": "accessories",
+    "additions": 8
+  },
+  {
+    "name": "Pet Grooming",
+    "image": "grooming",
+    "additions": 9
+  },
+  {
+    "name": "Pet Beds",
+    "image": "beds",
+    "additions": 9
+  },
+  {
+    "name": "Bird Supplies",
+    "image": "birds",
+    "additions": 10
+  },
+  {
+    "name": "Fish Supplies",
+    "image": "fish",
+    "additions": 10
+  },
+  {
+    "name": "Pet Treats",
+    "image": "treats",
+    "additions": 10
+  },
+  {
+    "name": "Pet Travel",
+    "image": "travel",
+    "additions": 10
+  },
+  {
+    "name": "Small Pet Supplies",
+    "image": "smallpets",
+    "additions": 10
+  }
+]

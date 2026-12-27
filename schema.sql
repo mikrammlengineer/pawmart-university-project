@@ -10,3 +10,4 @@ CREATE TABLE IF NOT EXISTS newsletter_subscribers(id INTEGER PRIMARY KEY AUTOINC
 CREATE TRIGGER IF NOT EXISTS restore_stock AFTER UPDATE OF status ON orders WHEN NEW.status='Cancelled' AND OLD.status!='Cancelled' BEGIN UPDATE products SET stock=stock+(SELECT qty FROM order_items WHERE order_id=NEW.id AND product_id=products.id) WHERE id IN (SELECT product_id FROM order_items WHERE order_id=NEW.id); END;
 CREATE TABLE IF NOT EXISTS uploads(id TEXT PRIMARY KEY,mime TEXT NOT NULL,data BLOB NOT NULL);
 CREATE TABLE IF NOT EXISTS login_attempts(key TEXT PRIMARY KEY,attempts INTEGER NOT NULL,reset INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS order_notifications(id INTEGER PRIMARY KEY AUTOINCREMENT, order_id INTEGER NOT NULL UNIQUE, status TEXT NOT NULL DEFAULT 'pending', attempts INTEGER NOT NULL DEFAULT 0, updated_at INTEGER NOT NULL DEFAULT 0, last_error TEXT, FOREIGN KEY(order_id) REFERENCES orders(id));
