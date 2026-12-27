@@ -1,0 +1,12 @@
+INSERT INTO categories(name) VALUES ('Dog Food'),('Cat Food'),('Pet Toys'),('Pet Accessories'),('Pet Grooming'),('Pet Beds');
+INSERT INTO products(category,name,price,image,description,features,specs,stock,rating,featured) VALUES
+(1,'Premium Adult Dog Food 3kg',4500,'1.webp','Crunchy bites for adult dogs who like a hearty breakfast. Keep the pouch sealed between meals and follow the feeding chart on the bag.','Resealable pouch • Medium kibble','Adult dogs / 3 kg',22,4.9,1),
+(2,'Ocean Fish Cat Food 1.5kg',2850,'2.webp','Small fish-flavoured biscuits with a satisfying crunch. Portion into a clean bowl and serve with fresh water nearby.','Ocean fish flavour • Bite-sized pieces','Adult cats / 1.5 kg',19,4.8,1),
+(1,'Chicken Puppy Food 2kg',3200,'3.webp','Small chicken-flavoured pieces for young pups. The compact bag fits easily in a kitchen cupboard and travels well.','Small kibble • Chicken flavour','Puppies / 2 kg',13,4.6,0),
+(3,'Interactive Rubber Dog Ball',750,'4.webp','A springy ball for supervised fetch in the garden. The raised texture makes it easy to pick up after a long throw.','Textured grip • Washable','Rubber / 7 cm',34,4.9,1),
+(3,'Feather Wand Cat Toy',650,'5.webp','Sweep the feathers along the floor to encourage stalking and pouncing. Put the wand away after supervised play.','Flexible wand • Fluttering tip','45 cm wand',27,4.7,0),
+(4,'Adjustable Pet Collar',950,'6.webp','A bright everyday collar with an easy slider for a comfortable fit. Measure around the neck before choosing.','Quick release • Adjustable strap','Nylon / 28–42 cm',12,4.8,0),
+(4,'Stainless Steel Feeding Bowl',1250,'7.webp','A smooth round bowl for water or kibble. The wide opening makes it easy to refill and rinse after meals.','Polished interior • Wide rim','Stainless steel / 750 ml',30,4.6,0),
+(5,'Gentle Pet Shampoo 500ml',1450,'8.webp','A mild wash for muddy paws and bath days. Massage into a wet coat, avoid the eyes and rinse thoroughly.','Light lather • Easy pour','For dogs / 500 ml',18,4.7,0),
+(6,'Soft Luxury Pet Bed',3500,'9.webp','A cosy spot for pets who sleep curled up. The raised edge doubles as a pillow and the plush centre cushions sleepy paws.','Padded rim • Soft pile','Polyester / 60 cm',10,4.9,1),
+(3,'Interactive Rope Chew Toy',850,'10.webp','A braided rope with chunky knots for supervised tug sessions. Check the fibres before play and replace when frayed.','Double knot • Braided grip','Cotton / 32 cm',16,4.8,0);
