@@ -2,7 +2,7 @@
 
 PawMart is a responsive pet store developed as a university project. Explore the live demo at https://pawmart-university.muhammadikramwebdev.workers.dev/. It demonstrates product discovery, customer accounts, a shopping cart, cash-on-delivery checkout and an administrative dashboard.
 
-The application runs on Cloudflare Workers with a D1 database. Its storefront includes 110 sample products across 11 categories and locally bundled illustrations. Prices, product descriptions, ratings, reviews and contact details are demonstration content.
+The application runs on Cloudflare Workers with a D1 database. Its storefront includes 120 sample products across 12 categories and locally bundled illustrations. Prices, product descriptions, ratings, reviews and contact details are demonstration content.
 
 ## Features
 
@@ -28,7 +28,7 @@ This is a demonstration project. Business details and testimonials are fictional
 
 ## Data and deployment
 
-The Cloudflare version uses D1 instead of MySQL. The `DB` Worker binding must reference the D1 database, and `ASSETS` serves the local `assets` directory. Initialise an empty D1 database with `schema.sql` followed by `seed.sql` and `catalog-expansion.sql` exactly once. The image assets remain local to the project. Product images uploaded by an administrator are stored in D1.
+The Cloudflare version uses D1 instead of MySQL. The `DB` Worker binding must reference the D1 database, and `ASSETS` serves the local `assets` directory. Initialise an empty D1 database with `schema.sql` followed by `seed.sql`, `catalog-expansion.sql` and `pet-houses.sql` exactly once. The image assets remain local to the project. Product images uploaded by an administrator are stored in D1.
 
 The database includes demo seed records. The original PHP/XAMPP project and this Cloudflare adaptation are separate versions. The Cloudflare backend was developed for the Workers runtime and was deployed using the Cloudflare API.
 

@@ -65,3 +65,5 @@ strong{color:#694432}
 input,select,textarea{border-color:#c2dae4}
 button.carousel-arrow{border-color:#69443266;color:#694432!important}
 button.dot{background:#69443266!important}button.dot.is-active{background:#694432!important}
+
+.sheet-houses{background-image:url("/assets/sheet-houses.webp")}

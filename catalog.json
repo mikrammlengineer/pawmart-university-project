@@ -53,5 +53,10 @@
     "name": "Small Pet Supplies",
     "image": "smallpets",
     "additions": 10
+  },
+  {
+    "name": "Pet Houses",
+    "image": "houses",
+    "additions": 10
   }
 ]
