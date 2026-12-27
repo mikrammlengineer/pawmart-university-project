@@ -40,3 +40,28 @@ article{box-shadow:0 6px 22px #244c4310} article .square{transition:transform .2
 .sheet-treats{background-image:url("/assets/sheet-treats.webp")}
 .sheet-travel{background-image:url("/assets/sheet-travel.webp")}
 .sheet-smallpets{background-image:url("/assets/sheet-smallpets.webp")}
+/* Brown, white and sky blue theme */
+:root{--ink:#4a3024;--accent:#8a5235;--line:#e8e2dd}
+body,header{background:#fff;color:var(--ink)}
+.bar,footer{background:#50372b;color:#fff}
+.logo span,.active,a:hover,article svg{color:#8a5235}
+.logo svg{fill:#8a5235}
+em{color:#8a5235}
+.btn,button:not(.plain){background:#694432;color:#fff}
+.btn:hover,button:not(.plain):hover{background:#386d88;color:#fff}
+button.dark{background:#50372b}
+.heading a,.details,form a,.box a:not(.btn){color:#376c87}
+strong{color:#694432}
+.hero-carousel,.hero-slide.slide-one{background:#d9f1fa}
+.hero-slide.slide-two{background:#d9edf5}
+.hero-slide.slide-three{background:#e3f4fa}
+.hero-copy small,.eyebrow{color:#73503d}
+.benefit-strip{background:#edf8fc;border-color:#d9eaf1}
+.benefit-strip span{color:#725f54}
+.cat .category-photo,.cat:nth-child(even) .category-photo{border-color:#abd9eb;background-color:#f2f9fc}
+.cat:nth-child(3n) .category-photo{border-color:#c49c80}
+.square,.product-tile{background-color:#f4fafc}
+.promo,.notice{background:#e3f4fb}
+input,select,textarea{border-color:#c2dae4}
+button.carousel-arrow{border-color:#69443266;color:#694432!important}
+button.dot{background:#69443266!important}button.dot.is-active{background:#694432!important}
